@@ -21,3 +21,5 @@ If the word are repeated then its count is incremented else the count remains as
 
 ## CONCLUSION: 
 So in this class we have learnt about while and for loops, nested loops, dictionaries and also reading a file and writing in a file as well. Thank you.
+Below is the YouTube **link** for the ICP2 Assignment
+https://youtu.be/Lqk4bNXZHK0
