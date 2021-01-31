@@ -22,6 +22,7 @@ Here the two values are taken from the user and arithmetic operations such as Ad
 Here the input is taken from the user and the string has been replaced as Pythons and printed it
 
 ## OUTPUT
+![](https://github.com/divyanshikgit/PythonClassLab/blob/main/ICP%201/Screenshots/ICP1%203%20Replace.png)
 https://github.com/divyanshikgit/PythonClassLab/blob/main/ICP%201/Screenshots/ICP1%203%20Replace.png
 ## Conclusion
 So in this class we have learnt about the basics of Python and how to apply them.
