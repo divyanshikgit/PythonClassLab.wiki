@@ -6,6 +6,7 @@ Student ID: **12574897**
 Student Name: **Divyanshi Kothari**
 
 ## 1. State differences between Python 2 and Python 3 versions.
+![](https://github.com/divyanshikgit/PythonClassLab/blob/main/ICP%201/Screenshots/Difference%20between%20Python%202%20and%20Python%203.png)
 
 ## 2a. Input the string “Python” as a list of characters from the console, delete at least 2 characters, reverse the resultant string and print it
 
