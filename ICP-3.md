@@ -24,4 +24,5 @@ Here random numbers between 1 to 20 are generated and the reshaped by 4,5 matrix
 ## Output:
 ![](https://github.com/divyanshikgit/PythonClassLab/blob/main/ICP%203/Screen%20shots/ICP3-%203%20%20Numpy.png)
 
-Conclusion: From this Python class we have learnt various classes and objects of Python, Numpy and Web scraping. Thank you
+## Conclusion: 
+From this Python class we have learnt various classes and objects of Python, Numpy and Web scraping. Thank you
