@@ -4,12 +4,7 @@
 
 Below is the YouTube **link** for ICP 3 :
 
-## Question 1 Create a class Employee and then do the following
-Create a data member to count the number of Employees
-Create a constructor to initialize name, family, salary, department
-Create a function to average salary
-Create a Fulltime Employeeclass and it should inherit the properties of Employee class
-Create the instances of Fulltime Employeeclass and Employee class and call their member functions.
+## Question 1 Create a class Employee and then do the following: Create a data member, constructor, function to average salary, Fulltime Employeeclass and it should inherit the properties of Employee class, Create the instances of Fulltime Employee class and Employee class and call their member functions.
 
 Here the employee class is created and data member is created for it. The total salary and the average salary is calculated. Here the properties of employee class is taken and member functions are called.
 ## Output
