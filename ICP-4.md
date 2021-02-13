@@ -20,7 +20,7 @@ Use train_test_split to create training and testing part
 Evaluate the model on test part using score 
 
 ## OUTPUT
-https://github.com/divyanshikgit/PythonClassLab/blob/main/ICP%204/Screen%20Shot/ICP4-3%20Divyanshi.png
+![](https://github.com/divyanshikgit/PythonClassLab/blob/main/ICP%204/Screen%20Shot/ICP4-3%20Divyanshi.png)
 
 ## CONCLUSION
 So in this class we have learnt about the basics of Python and how to apply them. Below is the YouTube link for the ICP1 
