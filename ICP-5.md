@@ -1,6 +1,6 @@
 Below is the YouTube link for the ICP 5 Assignment-
 
-## Student ID: 12574897 Student Name: Divyanshi Kothari
+### Student ID: 12574897 Student Name: Divyanshi Kothari
 
 ## 1. Delete all the outlier data for the GarageArea field (for the same data set in the use case: House Prices)
 
