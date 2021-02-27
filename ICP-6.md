@@ -1,4 +1,5 @@
 Below is the YouTube link for the ICP 6 Assignment-
+https://youtu.be/IvY1FrKUnPs
 
 ## Student ID: 12574897 Student Name: Divyanshi Kothari
 
@@ -44,4 +45,4 @@ Here on the data set the null values are removed. On this the Scaling is applied
 ## Conclusion
 So in this class we have learnt about the clustering techniques such as Clustering using K Means and Dimension reduction using PCA
 
-### Below is the YouTube link for the ICP 6 Assignment-
+### Below is the YouTube link for the ICP 6 Assignment-  https://youtu.be/IvY1FrKUnPs
