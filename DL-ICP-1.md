@@ -1,5 +1,7 @@
 Below is the YouTube link for the DL ICP 1 Assignment-
 
+## https://youtu.be/WNugeP8oXL0
+
 ## Student ID: 12574897 Student Name: Divyanshi Kothari
 
 ## 1. Use the use case in the class:  a.Add more Dense layers to the existing code and check how the accuracy changes.
@@ -36,3 +38,4 @@ Here Standard Scaler function is used with the label encoder to determine the ac
 So in this class we have learnt about the Deep Learning programming on Keras, NLP.
 
 Below is the YouTube link for the DL ICP 1 Assignment-
+https://youtu.be/WNugeP8oXL0
