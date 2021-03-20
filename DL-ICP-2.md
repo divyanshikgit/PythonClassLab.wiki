@@ -1,5 +1,6 @@
 
 Below is the YouTube link for the DL ICP 2 Assignment-
+https://youtu.be/dRhULUD9i64
 
 ## Student ID: 12574897 Student Name: Divyanshi Kothari
 
@@ -35,5 +36,3 @@ Below is the YouTube link for the DL ICP 2 Assignment-
 ## Conclusion
 So in this class we have learnt about the Neural Network, Back-propagation, Activation Function, Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
 
-
-Below is the YouTube link for the DL ICP 2 Assignment-
