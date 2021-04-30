@@ -1,4 +1,5 @@
 Below is the YouTube link for the DL ICP 6 Assignment-
+https://youtu.be/w4Sw1cPutM8
 
 ## Student ID: 12574897 Student Name: Divyanshi Kothari
 
